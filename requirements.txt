@@ -1,0 +1,16 @@
+# Requerimientos base para la app
+streamlit==1.39.0
+pandas==2.2.2
+numpy==1.26.4
+
+# Para mapas interactivos
+folium==0.17.0
+streamlit-folium==0.21.0
+
+# Para gráficos
+matplotlib==3.9.2
+seaborn==0.13.2
+plotly==5.24.1
+
+# Para manejo de imágenes (opcional)
+Pillow==10.4.0
